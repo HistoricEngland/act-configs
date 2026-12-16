@@ -3,7 +3,7 @@
     "project_name_url_safe": "arches-search",
     "project_repo_directory": "arches-search",
     "project_hash": "529cd",
-    "arches_version": "8.1",
+    "arches_version": "8.2",
     "arches_repo_organization": "archesproject",
-    "arches_repo_branch": "stable/8.1.0"
+    "arches_repo_branch": "dev/8.2.x"
 }
